@@ -1,5 +1,4 @@
-# SmartTrafficAI
-An AI-powered traffic management system that uses real-time data and predictive analytics to improve road safety and optimize traffic flow.
+# SmartTRafficAI
 SmartTrafficAI is an intelligent AI-based traffic surveillance system designed to improve road safety and automate the detection of traffic violations. The system leverages state-of-the-art computer vision models to monitor various traffic scenarios in real time and enforce rule compliance efficiently.
 
 🚦 Key Features
